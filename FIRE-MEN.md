@@ -15,7 +15,8 @@ The system is designed to provide optimum safety against fire and smoke in a giv
 3.          Richmond Selase Anku.
 4.          Naveen Ramanathan.
 
-              List of Possible Sensors
+             
+ List of Possible Sensors
 Tier 1 Basics
 1.          Flame sensor
 2.          Relays (6)
